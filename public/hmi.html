@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Moderator</title>
+    <link rel="stylesheet" href="/css/hmi.css">
+</head>
+<body>
+
+<section id="login" class="login">
+    <h1>Panel Moderator</h1>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password">
+    <button id="loginBtn" class="primary">Masuk</button>
+    <p id="loginError" class="error"></p>
+</section>
+
+<section id="panel" class="panel hidden">
+    <header>
+        <h1>Panel Moderator</h1>
+        <span id="conn" class="badge">Terhubung</span>
+    </header>
+
+    <div class="grid">
+        <div class="card">
+            <h2>Status</h2>
+            <div class="lights">
+                <div><p>Utara–Selatan</p><div class="lamp" id="lampNS"></div></div>
+                <div><p>Barat–Timur</p><div class="lamp" id="lampEW"></div></div>
+            </div>
+            <p class="meta">Sisa waktu: <b id="time">–</b></p>
+            <p class="meta">Simulasi: <b id="running">Berhenti</b></p>
+        </div>
+
+        <div class="card">
+            <h2>Kendali simulasi</h2>
+            <div class="btns">
+                <button data-cmd="start" class="primary">Mulai</button>
+                <button data-cmd="pause">Jeda</button>
+                <button data-cmd="reset" class="danger">Reset</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Mode lampu</h2>
+            <div class="btns">
+                <button id="modeAuto" data-mode="auto">Otomatis</button>
+                <button id="modeManual" data-mode="manual">Manual</button>
+            </div>
+            <p class="hint">Di mode manual, lampu berpindah lewat kuning dan merah semua lebih dulu.</p>
+            <div class="btns">
+                <button data-target="NS">Hijaukan Utara–Selatan</button>
+                <button data-target="EW">Hijaukan Barat–Timur</button>
+                <button data-target="RED">Semua merah</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Durasi (detik)</h2>
+            <label>Hijau (5–60) <input id="dGreen" type="number" min="5" max="60"></label>
+            <label>Kuning (2–10) <input id="dYellow" type="number" min="2" max="10"></label>
+            <label>Semua merah (1–10) <input id="dRed" type="number" min="1" max="10"></label>
+            <button id="saveDur" class="primary">Simpan durasi</button>
+        </div>
+    </div>
+
+    <p class="hint"><a href="/" target="_blank">Buka tampilan simulator</a></p>
+</section>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/js/hmi.js"></script>
+</body>
+</html>

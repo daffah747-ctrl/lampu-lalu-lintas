@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Persimpangan</title>
+    <link rel="stylesheet" href="/css/simulator.css">
+</head>
+<body>
+    <header>
+        <h1>Persimpangan Empat Arah</h1>
+        <div class="badges">
+            <span id="conn" class="badge">Menghubungkan…</span>
+            <span id="run" class="badge">Berhenti</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="canvas-wrap"><canvas id="canvas"></canvas></div>
+
+        <aside class="info">
+            <div class="row"><span>Utara–Selatan</span><b id="ns">Merah</b></div>
+            <div class="row"><span>Barat–Timur</span><b id="ew">Merah</b></div>
+            <div class="row"><span>Sisa waktu</span><b id="time">–</b></div>
+            <div class="row"><span>Mode</span><b id="mode">Otomatis</b></div>
+            <div class="row"><span>Kendaraan lewat</span><b id="count">0</b></div>
+        </aside>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/simulator.js"></script>
+</body>
+</html>

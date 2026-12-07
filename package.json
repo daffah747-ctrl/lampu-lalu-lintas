@@ -1,0 +1,13 @@
+{
+  "name": "lampu-lalu-lintas",
+  "version": "1.0.0",
+  "description": "Simulator persimpangan 4 arah dengan panel moderator (HMI) terpisah",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
