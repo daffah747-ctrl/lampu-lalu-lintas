@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Simulasi Lampu Lalu Lintas Perempatan</title>
+<meta name="claude:search" content="Simulasi perempatan jalan empat arah dengan lampu lalu lintas yang berganti hijau, kuning, merah. Mobil dan motor melaju lalu berhenti di garis stop saat lampu merah, lengkap dengan zebra cross dan hitung mundur. Mirip simulator traffic light atau intersection sandbox.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Simulasi Lampu Lalu Lintas Perempatan</h1>
+<p class="sub">Lalu lintas jalan di sisi kiri, seperti di Indonesia. Kendaraan berhenti di garis stop saat merah dan tidak ada yang berbelok.</p>
+<div class="wrap">
+  <canvas id="c" width="1280" height="1280" aria-label="Perempatan jalan dengan lampu lalu lintas dan kendaraan"></canvas>
+  <section class="panel">
+    <div class="count"><b id="cd">10</b><span id="ph">Utara–Selatan hijau</span></div>
+    <div class="heads" id="heads"></div>
+    <div class="ctl">
+      <label>Durasi hijau <input id="gr" type="range" min="5" max="20" value="10"><output id="grv">10 dtk</output></label>
+      <label>Kepadatan <input id="dn" type="range" min="1" max="5" value="3"><output id="dnv">3</output></label>
+      <label>Kecepatan simulasi <input id="sp" type="range" min="1" max="4" value="1"><output id="spv">1x</output></label>
+      <div class="row"><button id="pz">Jeda</button><small>Kendaraan lewat: <b id="ct">0</b></small></div>
+    </div>
+  </section>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
